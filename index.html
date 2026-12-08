@@ -70,8 +70,7 @@ const eco=[
 {id:"E14",q:"猫咪最常选择在哪里休息？",type:"multi",opts:["高处","纸箱 / 封闭空间","窗边","软垫 / 猫窝","主人身边","桌面 / 柜子","床或沙发","其他"],map:{"高处":"高空统治者","纸箱 / 封闭空间":"纸箱钉子户","窗边":"阳光观察员","主人身边":"人形挂件","床或沙发":"沙发地主"}},
 {id:"E15",q:"你最希望改善猫咪生活中的哪件事？",type:"multi",opts:["攀爬 / 垂直空间","独处时娱乐","互动陪玩","饮水体验","喂食管理","猫砂与清洁","掉毛清理","外出 / 运输","环境监测","暂时没有"],map:{}}]}];
 
-</script>
-<script>
+
 let state={profile:{},answers:{},ecoAnswers:{},ecoDone:[],order:[],idx:0,ecoIdx:0,moduleIdx:0};
 function save(){localStorage.setItem("catEcoDemo01",JSON.stringify(state))}
 function load(){try{let s=JSON.parse(localStorage.getItem("catEcoDemo01"));if(s)state={...state,...s}}catch(e){}}
